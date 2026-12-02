@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Raj | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="floating-nav">
+    <button id="themeToggle" class="icon-btn" type="button" title="Toggle Theme">☀</button>
+    <a href="#home" class="nav-pill active">Home</a>
+    <a href="#about" class="nav-pill">About</a>
+    <a href="#projects" class="nav-pill">Projects</a>
+    <a href="#skills" class="nav-pill">Skills</a>
+    <a href="mailto:kumararyan2005816@gmail.com" class="mail-pill">✉</a>
+  </header>
+
+  <main id="home" class="page">
+    <!-- HERO + PERSONAL AI -->
+    <section class="hero">
+      <h1>Hi, I'm <span>Aryan</span></h1>
+      <p class="subtitle">
+        BCA student building practical web interfaces and database-driven tools.
+      </p>
+
+      <div class="ai-box">
+        <div class="ai-title">✦ ASK AI ABOUT ARYAN</div>
+        <form id="aiForm" class="ai-row">
+          <input
+            id="aiInput"
+            type="text"
+            placeholder="Ask something about Aryan..."
+            required
+          />
+          <button type="submit" class="ask-btn">Ask ➤</button>
+        </form>
+
+        <div class="chips">
+          <button type="button" class="chip">Who is Aryan?</button>
+          <button type="button" class="chip">What are your core technical skills?</button>
+          <button type="button" class="chip">Tell me about your featured projects.</button>
+          <button type="button" class="chip">How can we work together?</button>
+        </div>
+
+        <div id="aiAnswer" class="ai-answer hidden">
+          <span class="chat-badge">💬</span>
+          <p id="aiAnswerText"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="kicker">KNOW ME BETTER</div>
+      <h2 class="heading">About <span>Me</span></h2>
+
+      <div class="about-grid about-cards-3">
+        <div class="bento about-bento-card">
+          <div class="mini-label">PROFILE</div>
+          <h3>Aryan Raj</h3>
+          <p>
+            BCA student and aspiring software developer focused on turning practical
+            logic into reliable, user-friendly applications.
+          </p>
+        </div>
+
+        <div class="bento about-bento-card">
+          <div class="mini-label">UNIVERSITY</div>
+          <h3>Jharkhand Rai University</h3>
+          <p>
+            Pursuing Bachelor of Computer Applications with hands-on practice in web
+            fundamentals, structured data, and problem solving.
+          </p>
+        </div>
+
+        <div class="bento about-bento-card">
+          <div class="mini-label">APPROACH &amp; STACK</div>
+          <h3>Web &amp; Database Foundations</h3>
+          <p>
+            Working with HTML5, CSS3, JavaScript, Python, SQL, and Git/GitHub to build
+            readable code and structured project workflows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONLY 2 PROJECTS WITH RELATED VISUALS + ZOOM + GITHUB LINK -->
+    <section id="projects" class="section">
+      <div class="kicker">PORTFOLIO</div>
+      <h2 class="heading">Featured <span>Projects</span></h2>
+
+      <div class="projects-list">
+        <a
+          class="proj-card orange"
+          href="https://github.com/kartikaryan16/personal-portfolio"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="proj-pic-wrap">
+            <img
+              class="proj-pic"
+              alt="Personal Developer Portfolio layout preview"
+              src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='260' viewBox='0 0 600 260'%3E%3Crect width='600' height='260' rx='14' fill='%231c1229'/%3E%3Ccircle cx='34' cy='26' r='6' fill='%23fb7185'/%3E%3Ccircle cx='54' cy='26' r='6' fill='%23facc15'/%3E%3Ccircle cx='74' cy='26' r='6' fill='%234ade80'/%3E%3Crect x='24' y='52' width='220' height='180' rx='10' fill='%2329193d'/%3E%3Crect x='262' y='52' width='314' height='84' rx='10' fill='%2329193d'/%3E%3Crect x='262' y='148' width='314' height='84' rx='10' fill='%2329193d'/%3E%3Crect x='42' y='74' width='140' height='12' rx='6' fill='%23f472b6'/%3E%3Crect x='42' y='100' width='180' height='10' rx='5' fill='%23a78bfa'/%3E%3Crect x='282' y='76' width='190' height='12' rx='6' fill='%23fb923c'/%3E%3Crect x='282' y='170' width='220' height='12' rx='6' fill='%2338bdf8'/%3E%3C/svg%3E"
+            />
+          </div>
+          <div class="proj-badge">01 • FRONTEND WEB</div>
+          <h3>Personal Developer Portfolio</h3>
+          <p>
+            Interactive developer portfolio featuring theme switching, smooth navigation,
+            and an interactive Q&amp;A box built with HTML5, CSS3, and JavaScript.
+          </p>
+          <div class="proj-footer">
+            <span>HTML5 • CSS3 • JavaScript</span>
+            <b>GitHub Code ↗</b>
+          </div>
+        </a>
+
+        <a
+          class="proj-card green"
+          href="https://github.com/kartikaryan16/student-record-system"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="proj-pic-wrap">
+            <img
+              class="proj-pic"
+              alt="Student Record Management System table preview"
+              src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='260' viewBox='0 0 600 260'%3E%3Crect width='600' height='260' rx='14' fill='%230d241c'/%3E%3Crect x='24' y='24' width='552' height='42' rx='8' fill='%23153b2e'/%3E%3Crect x='42' y='39' width='110' height='12' rx='6' fill='%2334d399'/%3E%3Crect x='210' y='39' width='150' height='12' rx='6' fill='%23a7f3d0'/%3E%3Crect x='420' y='39' width='120' height='12' rx='6' fill='%236ee7b7'/%3E%3Crect x='24' y='80' width='552' height='44' rx='8' fill='%23123126'/%3E%3Crect x='24' y='134' width='552' height='44' rx='8' fill='%23123126'/%3E%3Crect x='24' y='188' width='552' height='44' rx='8' fill='%23123126'/%3E%3Crect x='42' y='96' width='70' height='10' rx='5' fill='%23d1fae5'/%3E%3Crect x='210' y='96' width='180' height='10' rx='5' fill='%23a7f3d0'/%3E%3Crect x='420' y='96' width='100' height='10' rx='5' fill='%2334d399'/%3E%3C/svg%3E"
+            />
+          </div>
+          <div class="proj-badge">02 • PYTHON &amp; SQL</div>
+          <h3>Student Record Management System</h3>
+          <p>
+            Student record application to add, view, update, and search records using
+            Python logic and SQL queries.
+          </p>
+          <div class="proj-footer">
+            <span>Python • SQL • Git &amp; GitHub</span>
+            <b>GitHub Code ↗</b>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- DOTTED ORBIT SKILLS WITH GLOWING BADGE -->
+    <section id="skills" class="section">
+      <div class="kicker">TECH STACK</div>
+      <h2 class="heading">My <span>Skills</span></h2>
+
+      <div class="radar-stage">
+        <div id="radarCircle" class="radar-circle">
+          <div class="radar-orbit" id="radarOrbit">
+            <button
+              type="button"
+              class="orb-item o1 active"
+              data-badge="HTML5 / CSS3"
+              data-detail="Structures and styles responsive web pages"
+              aria-label="HTML5 and CSS3"
+            >
+              <span class="orb-inner">
+                <span class="mini-badge html-b">H5</span>
+                <span class="mini-badge css-b">C3</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="orb-item o2"
+              data-badge="JAVASCRIPT"
+              data-detail="Handles theme toggle, Q&amp;A box and interactions"
+              aria-label="JavaScript"
+            >
+              <span class="orb-inner js-box">JS</span>
+            </button>
+
+            <button
+              type="button"
+              class="orb-item o3"
+              data-badge="PYTHON"
+              data-detail="Drives logic in Student Record Management System"
+              aria-label="Python"
+            >
+              <span class="orb-inner py-box">PY</span>
+            </button>
+
+            <button
+              type="button"
+              class="orb-item o4"
+              data-badge="SQL"
+              data-detail="Stores and queries student records"
+              aria-label="SQL"
+            >
+              <span class="orb-inner sql-box">SQL</span>
+            </button>
+
+            <button
+              type="button"
+              class="orb-item o5"
+              data-badge="GIT &amp; GITHUB"
+              data-detail="Manages code versions and repositories"
+              aria-label="Git and GitHub"
+            >
+              <span class="orb-inner git-box">GIT</span>
+            </button>
+          </div>
+
+          <div class="radar-callout">
+            <span id="skillGlowBadge" class="glow-badge">HTML5 / CSS3</span>
+            <p id="skillGlowDesc" class="glow-desc">
+              Structures and styles responsive web pages
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
